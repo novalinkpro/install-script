@@ -2,11 +2,11 @@
 # ================================================
 # SSH BOT PRO ULTIMATE v9.1.0
 # 
-# CARACTERÍSTICAS COMPLETAS:
-# ? Múltiples aplicaciones (Internet Ilimitado + IPTV)
+# CARACTERÃSTICAS COMPLETAS:
+# ? MÃºltiples aplicaciones (Internet Ilimitado + IPTV)
 # ? Sorteo unificado (Internet, TV Digital o ambos)
 # ? Notificaciones en grupo de WhatsApp
-# ? Sistema de revendedores con créditos
+# ? Sistema de revendedores con crÃ©ditos
 # ? MercadoPago SDK v2.x FULLY FIXED
 # ? WhatsApp Web parcheado (no markedUnread error)
 # ? Panel de control con todas las opciones
@@ -30,7 +30,7 @@ exec > >(tee -a "$INSTALL_LOG") 2>&1
 on_error() {
     local exit_code=$?
     local line_no=$1
-    echo -e "\n${RED}? Error en la línea ${line_no}. Revisa $INSTALL_LOG${NC}"
+    echo -e "\n${RED}? Error en la lÃ­nea ${line_no}. Revisa $INSTALL_LOG${NC}"
     exit $exit_code
 }
 trap 'on_error $LINENO' ERR
@@ -50,32 +50,32 @@ clear
 echo -e "${CYAN}${BOLD}"
 cat << "BANNER"
 +--------------------------------------------------------------+
-¦                                                              ¦
-¦     ¦¦¦¦¦¦¦+¦¦¦¦¦¦¦+¦¦¦  ¦¦+    ¦¦¦¦¦¦+  ¦¦¦¦¦¦+ ¦¦¦¦¦¦¦¦+  ¦
-¦     ¦¦+----+¦¦+----+¦¦¦  ¦¦¦    ¦¦+--¦¦+¦¦+---¦¦++--¦¦+--+  ¦
-¦     ¦¦¦¦¦¦¦+¦¦¦¦¦¦¦+¦¦¦¦¦¦¦¦    ¦¦¦¦¦¦++¦¦¦   ¦¦¦   ¦¦¦     ¦
-¦     +----¦¦¦+----¦¦¦¦¦+--¦¦¦    ¦¦+--¦¦+¦¦¦   ¦¦¦   ¦¦¦     ¦
-¦     ¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦  ¦¦¦    ¦¦¦¦¦¦+++¦¦¦¦¦¦++   ¦¦¦     ¦
-¦     +------++------++-+  +-+    +-----+  +-----+    +-+     ¦
-¦--------------------------------------------------------------¦
-¦                                                              ¦
-¦   ?? SSH BOT PRO ULTIMATE v9.1.0                         ¦
-¦   ?? Múltiples APKs (Internet + IPTV)                      ¦
-¦   ?? Sorteo Unificado (Internet / TV / Ambos)              ¦
-¦   ?? Notificaciones en Grupo WhatsApp                      ¦
-¦   ?? MercadoPago SDK v2.x FULLY FIXED                      ¦
-¦   ?? Sistema Revendedores con Créditos                     ¦
-¦                                                              ¦
+Â¦                                                              Â¦
+Â¦     Â¦Â¦Â¦Â¦Â¦Â¦Â¦+Â¦Â¦Â¦Â¦Â¦Â¦Â¦+Â¦Â¦Â¦  Â¦Â¦+    Â¦Â¦Â¦Â¦Â¦Â¦+  Â¦Â¦Â¦Â¦Â¦Â¦+ Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦+  Â¦
+Â¦     Â¦Â¦+----+Â¦Â¦+----+Â¦Â¦Â¦  Â¦Â¦Â¦    Â¦Â¦+--Â¦Â¦+Â¦Â¦+---Â¦Â¦++--Â¦Â¦+--+  Â¦
+Â¦     Â¦Â¦Â¦Â¦Â¦Â¦Â¦+Â¦Â¦Â¦Â¦Â¦Â¦Â¦+Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦    Â¦Â¦Â¦Â¦Â¦Â¦++Â¦Â¦Â¦   Â¦Â¦Â¦   Â¦Â¦Â¦     Â¦
+Â¦     +----Â¦Â¦Â¦+----Â¦Â¦Â¦Â¦Â¦+--Â¦Â¦Â¦    Â¦Â¦+--Â¦Â¦+Â¦Â¦Â¦   Â¦Â¦Â¦   Â¦Â¦Â¦     Â¦
+Â¦     Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦  Â¦Â¦Â¦    Â¦Â¦Â¦Â¦Â¦Â¦+++Â¦Â¦Â¦Â¦Â¦Â¦++   Â¦Â¦Â¦     Â¦
+Â¦     +------++------++-+  +-+    +-----+  +-----+    +-+     Â¦
+Â¦--------------------------------------------------------------Â¦
+Â¦                                                              Â¦
+Â¦   ?? SSH BOT PRO ULTIMATE v9.1.0                         Â¦
+Â¦   ?? MÃºltiples APKs (Internet + IPTV)                      Â¦
+Â¦   ?? Sorteo Unificado (Internet / TV / Ambos)              Â¦
+Â¦   ?? Notificaciones en Grupo WhatsApp                      Â¦
+Â¦   ?? MercadoPago SDK v2.x FULLY FIXED                      Â¦
+Â¦   ?? Sistema Revendedores con CrÃ©ditos                     Â¦
+Â¦                                                              Â¦
 +--------------------------------------------------------------+
 BANNER
 echo -e "${NC}"
 
-echo -e "${GREEN}? CARACTERÍSTICAS ULTIMATE INCLUIDAS:${NC}"
-echo -e "  ?? ${CYAN}Múltiples aplicaciones:${NC} Internet Ilimitado + IPTV"
+echo -e "${GREEN}? CARACTERÃSTICAS ULTIMATE INCLUIDAS:${NC}"
+echo -e "  ?? ${CYAN}MÃºltiples aplicaciones:${NC} Internet Ilimitado + IPTV"
 echo -e "  ?? ${CYAN}Sorteo unificado:${NC} Internet, TV Digital o ambos"
 echo -e "  ?? ${CYAN}Notificaciones:${NC} Inscripciones y ganadores en grupo"
 echo -e "  ?? ${CYAN}MercadoPago:${NC} SDK v2.x con fechas ISO 8601"
-echo -e "  ?? ${CYAN}Validación token:${NC} Regex corregida"
+echo -e "  ?? ${CYAN}ValidaciÃ³n token:${NC} Regex corregida"
 echo -e "  ?? ${CYAN}WhatsApp Web:${NC} Parche markedUnread"
 echo -e "  ? ${CYAN}Ajustes:${NC} Test 2h | Limpieza cada 15min"
 echo -e "${CYAN}--------------------------------------------------------------${NC}\n"
@@ -91,28 +91,28 @@ fi
 echo -e "${CYAN}${BOLD}?? DETECTANDO IP DEL SERVIDOR...${NC}"
 SERVER_IP=$(curl -4 -s --max-time 10 ifconfig.me 2>/dev/null || hostname -I | awk '{print $1}' || echo "127.0.0.1")
 if [[ -z "$SERVER_IP" || "$SERVER_IP" == "127.0.0.1" ]]; then
-    echo -e "${RED}? No se pudo obtener IP pública${NC}"
+    echo -e "${RED}? No se pudo obtener IP pÃºblica${NC}"
     read -p "?? Ingresa la IP del servidor manualmente: " SERVER_IP
 fi
 
 echo -e "${GREEN}? IP detectada: ${CYAN}$SERVER_IP${NC}\n"
 
-# Confirmar instalación
-echo -e "${YELLOW}??  ESTE INSTALADOR HARÁ:${NC}"
-echo -e "   • Instalar Node.js 20.x + Chrome"
-echo -e "   • Crear SSH Bot Pro ULTIMATE con múltiples APKs"
-echo -e "   • Sorteo unificado (Internet / TV Digital / Ambos)"
-echo -e "   • Notificaciones en grupo de WhatsApp"
-echo -e "   • Aplicar parche error WhatsApp Web"
-echo -e "   • Panel de control con todas las opciones"
-echo -e "   • Sistema de revendedores con créditos"
-echo -e "   • Test 2h | Cron limpieza cada 15min"
-echo -e "\n${RED}??  Se eliminarán instalaciones anteriores${NC}"
+# Confirmar instalaciÃ³n
+echo -e "${YELLOW}??  ESTE INSTALADOR HARÃ:${NC}"
+echo -e "   â€¢ Instalar Node.js 20.x + Chrome"
+echo -e "   â€¢ Crear SSH Bot Pro ULTIMATE con mÃºltiples APKs"
+echo -e "   â€¢ Sorteo unificado (Internet / TV Digital / Ambos)"
+echo -e "   â€¢ Notificaciones en grupo de WhatsApp"
+echo -e "   â€¢ Aplicar parche error WhatsApp Web"
+echo -e "   â€¢ Panel de control con todas las opciones"
+echo -e "   â€¢ Sistema de revendedores con crÃ©ditos"
+echo -e "   â€¢ Test 2h | Cron limpieza cada 15min"
+echo -e "\n${RED}??  Se eliminarÃ¡n instalaciones anteriores${NC}"
 
-read -p "$(echo -e "${YELLOW}¿Continuar con la instalación? (s/N): ${NC}")" -n 1 -r
+read -p "$(echo -e "${YELLOW}Â¿Continuar con la instalaciÃ³n? (s/N): ${NC}")" -n 1 -r
 echo
 if [[ ! $REPLY =~ ^[Ss]$ ]]; then
-    echo -e "${RED}? Instalación cancelada${NC}"
+    echo -e "${RED}? InstalaciÃ³n cancelada${NC}"
     exit 0
 fi
 
@@ -125,7 +125,7 @@ echo -e "${YELLOW}?? Actualizando sistema...${NC}"
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq > /dev/null 2>&1
 
-echo -e "${YELLOW}?? Instalando paquetes básicos...${NC}"
+echo -e "${YELLOW}?? Instalando paquetes bÃ¡sicos...${NC}"
 apt-get install -y -qq \
     curl wget git unzip \
     sqlite3 jq nano htop \
@@ -199,9 +199,9 @@ chmod -R 755 "$INSTALL_DIR"
 chmod -R 700 /root/.wwebjs_auth
 
 # ================================================
-# CREAR CONFIGURACIÓN COMPLETA
+# CREAR CONFIGURACIÃ“N COMPLETA
 # ================================================
-echo -e "${YELLOW}?? Creando configuración...${NC}"
+echo -e "${YELLOW}?? Creando configuraciÃ³n...${NC}"
 
 cat > "$CONFIG_FILE" << 'CONFIGEOF'
 {
@@ -214,11 +214,11 @@ cat > "$CONFIG_FILE" << 'CONFIGEOF'
         "test_hours": 2,
         "currency": "ARS",
         "plans": [
-            { "id": "7d_1c",  "label": "7 días",  "days": 7,  "connections": 1, "price": 500.00 },
-            { "id": "15d_1c", "label": "15 días", "days": 15, "connections": 1, "price": 800.00 },
-            { "id": "30d_1c", "label": "30 días", "days": 30, "connections": 1, "price": 1200.00 },
-            { "id": "30d_2c", "label": "30 días", "days": 30, "connections": 2, "price": 1600.00 },
-            { "id": "30d_3c", "label": "30 días", "days": 30, "connections": 3, "price": 2000.00 }
+            { "id": "7d_1c",  "label": "7 dÃ­as",  "days": 7,  "connections": 1, "price": 500.00 },
+            { "id": "15d_1c", "label": "15 dÃ­as", "days": 15, "connections": 1, "price": 800.00 },
+            { "id": "30d_1c", "label": "30 dÃ­as", "days": 30, "connections": 1, "price": 1200.00 },
+            { "id": "30d_2c", "label": "30 dÃ­as", "days": 30, "connections": 2, "price": 1600.00 },
+            { "id": "30d_3c", "label": "30 dÃ­as", "days": 30, "connections": 3, "price": 2000.00 }
         ],
         "legacy": {
             "price_7d": 500.00,
@@ -250,7 +250,7 @@ cat > "$CONFIG_FILE" << 'CONFIGEOF'
             {
                 "id": "A",
                 "name": "Internet Ilimitado",
-                "description": "VPN/SSH para navegación ilimitada",
+                "description": "VPN/SSH para navegaciÃ³n ilimitada",
                 "icon": "??",
                 "file": "/root/app.apk",
                 "enabled": true
@@ -326,7 +326,7 @@ cat > "$CONFIG_FILE" << 'CONFIGEOF'
 }
 CONFIGEOF
 
-# Reemplazar IP en la configuración
+# Reemplazar IP en la configuraciÃ³n
 sed -i "s/SERVER_IP_PLACEHOLDER/$SERVER_IP/g" "$CONFIG_FILE"
 
 # ================================================
@@ -557,7 +557,7 @@ CREATE TABLE servex_links (
     UNIQUE(phone, local_username)
 );
 
--- Índices
+-- Ãndices
 CREATE INDEX idx_users_phone ON users(phone);
 CREATE INDEX idx_users_status ON users(status);
 CREATE INDEX idx_payments_status ON payments(status);
@@ -618,12 +618,12 @@ find node_modules/whatsapp-web.js -name "Client.js" -type f -exec sed -i 's/cons
 echo -e "${GREEN}? Parche markedUnread aplicado${NC}"
 
 # ================================================
-# CREAR BOT.JS (VERSIÓN COMPLETA)
+# CREAR BOT.JS (VERSIÃ“N COMPLETA)
 # ================================================
 echo -e "${YELLOW}?? Creando bot.js con todas las funcionalidades...${NC}"
 
-# Aquí iría el código completo de bot.js
-# Debido a la longitud, continúa en la siguiente parte...
+# AquÃ­ irÃ­a el cÃ³digo completo de bot.js
+# Debido a la longitud, continÃºa en la siguiente parte...
 cat > "bot.js" << 'BOTEOF'
 const { Client, LocalAuth, MessageMedia } = require('whatsapp-web.js');
 const qrcodeTerminal = require('qrcode-terminal');
@@ -641,7 +641,7 @@ const express = require('express');
 
 const execPromise = util.promisify(exec);
 
-// ========= CONFIGURACIÓN =========
+// ========= CONFIGURACIÃ“N =========
 function loadConfig() {
     delete require.cache[require.resolve('/opt/ssh-bot/config/config.json')];
     return require('/opt/ssh-bot/config/config.json');
@@ -820,7 +820,7 @@ async function createSSHUser(phone, username, password, days, connections = 1) {
             db.run(
                 `INSERT INTO users (phone, username, password, tipo, expires_at, max_connections, status) VALUES (?, ?, ?, 'premium', ?, ?, 1)`,
                 [phone, username, password, expireFull, connections],
-                (err) => err ? reject(err) : resolve({ username, password, expires: expireFull, tipo: 'premium', duration: `${days} días` })
+                (err) => err ? reject(err) : resolve({ username, password, expires: expireFull, tipo: 'premium', duration: `${days} dÃ­as` })
             );
         });
     }
@@ -843,7 +843,7 @@ async function sendAccountStatus(phone) {
 
     const exp = moment(localRow.expires_at);
     const diffDays = Math.max(0, exp.diff(moment(), 'days'));
-    await client.sendMessage(phone, `?? *MI CUENTA*\n\n?? Usuario: *${localRow.username}*\n?? Clave: *${localRow.password}*\n? Días disponibles: ${diffDays}\n??? Vence: ${exp.format('DD/MM/YYYY HH:mm')}\n?? Conexiones: ${localRow.max_connections}\n\n?? Escribe *menu* para volver`, { sendSeen: false });
+    await client.sendMessage(phone, `?? *MI CUENTA*\n\n?? Usuario: *${localRow.username}*\n?? Clave: *${localRow.password}*\n? DÃ­as disponibles: ${diffDays}\n??? Vence: ${exp.format('DD/MM/YYYY HH:mm')}\n?? Conexiones: ${localRow.max_connections}\n\n?? Escribe *menu* para volver`, { sendSeen: false });
 }
 
 // ========= WHATSAPP CLIENT =========
@@ -870,7 +870,7 @@ client.on('authenticated', () => console.log(chalk.green('? Autenticado')));
 client.on('ready', () => {
     console.clear();
     console.log(chalk.green.bold('\n? BOT ULTIMATE CONECTADO Y OPERATIVO\n'));
-    console.log(chalk.cyan('?? Envía "menu" a tu WhatsApp\n'));
+    console.log(chalk.cyan('?? EnvÃ­a "menu" a tu WhatsApp\n'));
 });
 
 // ========= MANEJO DE MENSAJES =========
@@ -885,10 +885,10 @@ client.on('message', async (msg) => {
     // ========= MENU PRINCIPAL =========
     if (['menu', 'hola', 'start', 'hi'].includes(text)) {
         await client.sendMessage(phone, `+--------------------------------------+
-¦   ?? *SSH BOT PRO ULTIMATE*          ¦
+Â¦   ?? *SSH BOT PRO ULTIMATE*          Â¦
 +--------------------------------------+
 
-?? *MENÚ:*
+?? *MENÃš:*
 
 ?? *1* - Prueba GRATIS (2h)
 ?? *2* - Planes premium
@@ -902,7 +902,7 @@ client.on('message', async (msg) => {
 ?? *MI CUENTA* - Ver estado de tu cuenta
 ?? *6* - Soporte
 
-?? Responde con el número o escribe *MI CUENTA*`, { sendSeen: false });
+?? Responde con el nÃºmero o escribe *MI CUENTA*`, { sendSeen: false });
         return;
     }
 
@@ -914,7 +914,7 @@ client.on('message', async (msg) => {
         });
         
         if (used) {
-            await client.sendMessage(phone, `?? *YA USASTE TU PRUEBA HOY*\n\n? Vuelve mañana\n?? *Escribe 2* para planes`, { sendSeen: false });
+            await client.sendMessage(phone, `?? *YA USASTE TU PRUEBA HOY*\n\n? Vuelve maÃ±ana\n?? *Escribe 2* para planes`, { sendSeen: false });
             return;
         }
         
@@ -924,7 +924,7 @@ client.on('message', async (msg) => {
         await createSSHUser(phone, username, password, 0, 1);
         db.run(`INSERT OR IGNORE INTO daily_tests (phone, date) VALUES (?, ?)`, [phone, today]);
         
-        await client.sendMessage(phone, `? *PRUEBA ACTIVADA*\n\n?? Usuario: *${username}*\n?? Contraseña: *${password}*\n? Duración: 2 horas\n?? Conexiones: 1\n\n?? *PARA CONECTAR:*\n1. Descarga la app (Escribe *5*)\n2. Ingresa usuario y contraseña\n3. ¡Listo!\n\n?? ¿Te gustó? *Escribe 2*`, { sendSeen: false });
+        await client.sendMessage(phone, `? *PRUEBA ACTIVADA*\n\n?? Usuario: *${username}*\n?? ContraseÃ±a: *${password}*\n? DuraciÃ³n: 2 horas\n?? Conexiones: 1\n\n?? *PARA CONECTAR:*\n1. Descarga la app (Escribe *5*)\n2. Ingresa usuario y contraseÃ±a\n3. Â¡Listo!\n\n?? Â¿Te gustÃ³? *Escribe 2*`, { sendSeen: false });
         return;
     }
 
@@ -937,11 +937,11 @@ client.on('message', async (msg) => {
             return;
         }
         
-        let menuText = `?? *SELECCIONA APLICACIÓN*\n\n`;
+        let menuText = `?? *SELECCIONA APLICACIÃ“N*\n\n`;
         apps.forEach(app => {
             menuText += `${app.icon} *${app.id}* - ${app.name}\n   ${app.description}\n\n`;
         });
-        menuText += `Responde con la letra de la app que deseas descargar.\n\n?? Ejemplo: *${apps[0]?.id}* para ${apps[0]?.name}\n\n?? *0* - Volver al menú`;
+        menuText += `Responde con la letra de la app que deseas descargar.\n\n?? Ejemplo: *${apps[0]?.id}* para ${apps[0]?.name}\n\n?? *0* - Volver al menÃº`;
         
         await client.sendMessage(phone, menuText, { sendSeen: false });
         
@@ -950,19 +950,19 @@ client.on('message', async (msg) => {
             const selected = msgCollect.body.trim().toUpperCase();
             
             if (selected === '0') {
-                await client.sendMessage(phone, `? Volviendo al menú principal. Escribe *menu* para acceder.`, { sendSeen: false });
+                await client.sendMessage(phone, `? Volviendo al menÃº principal. Escribe *menu* para acceder.`, { sendSeen: false });
                 client.removeListener('message', collector);
                 return;
             }
             
             const selectedApp = apps.find(a => a.id === selected);
             if (!selectedApp) {
-                await client.sendMessage(phone, `? Opción inválida. Responde con *${apps.map(a => a.id).join('*, *')}* o *0* para salir.`, { sendSeen: false });
+                await client.sendMessage(phone, `? OpciÃ³n invÃ¡lida. Responde con *${apps.map(a => a.id).join('*, *')}* o *0* para salir.`, { sendSeen: false });
                 return;
             }
             
             if (!fs.existsSync(selectedApp.file)) {
-                await client.sendMessage(phone, `? *APK NO DISPONIBLE*\n\n${selectedApp.name} no está disponible momentáneamente.\n\nContacta soporte.`, { sendSeen: false });
+                await client.sendMessage(phone, `? *APK NO DISPONIBLE*\n\n${selectedApp.name} no estÃ¡ disponible momentÃ¡neamente.\n\nContacta soporte.`, { sendSeen: false });
                 client.removeListener('message', collector);
                 return;
             }
@@ -971,7 +971,7 @@ client.on('message', async (msg) => {
                 const stats = fs.statSync(selectedApp.file);
                 const fileSize = (stats.size / (1024 * 1024)).toFixed(2);
                 
-                await client.sendMessage(phone, `${selectedApp.icon} *DESCARGANDO ${selectedApp.name}*\n\n?? Archivo: ${path.basename(selectedApp.file)}\n?? Tamaño: ${fileSize} MB\n\n? Enviando archivo, espera...`, { sendSeen: false });
+                await client.sendMessage(phone, `${selectedApp.icon} *DESCARGANDO ${selectedApp.name}*\n\n?? Archivo: ${path.basename(selectedApp.file)}\n?? TamaÃ±o: ${fileSize} MB\n\n? Enviando archivo, espera...`, { sendSeen: false });
                 
                 const media = MessageMedia.fromFilePath(selectedApp.file);
                 await client.sendMessage(phone, media, {
@@ -1013,7 +1013,7 @@ client.on('message', async (msg) => {
         });
         
         if (alreadyParticipated) {
-            await client.sendMessage(phone, `?? *YA ESTÁS PARTICIPANDO*\n\nYa te registraste en el sorteo *${activeRaffle.title}*.\n\n?? ¡Buena suerte!`, { sendSeen: false });
+            await client.sendMessage(phone, `?? *YA ESTÃS PARTICIPANDO*\n\nYa te registraste en el sorteo *${activeRaffle.title}*.\n\n?? Â¡Buena suerte!`, { sendSeen: false });
             return;
         }
         
@@ -1021,13 +1021,13 @@ client.on('message', async (msg) => {
         let entryType = '';
         
         if (activeRaffle.type === 'internet') {
-            prizeText = `?? *Premio: ${activeRaffle.internet_prize_days} días de Internet Ilimitado*`;
+            prizeText = `?? *Premio: ${activeRaffle.internet_prize_days} dÃ­as de Internet Ilimitado*`;
             entryType = 'internet';
         } else if (activeRaffle.type === 'tvdigital') {
-            prizeText = `?? *Premio: ${activeRaffle.tvdigital_prize_days} días de TV Digital*`;
+            prizeText = `?? *Premio: ${activeRaffle.tvdigital_prize_days} dÃ­as de TV Digital*`;
             entryType = 'tvdigital';
         } else {
-            prizeText = `?? *Premios:*\n?? ${activeRaffle.internet_prize_days} días de Internet Ilimitado\n?? ${activeRaffle.tvdigital_prize_days} días de TV Digital`;
+            prizeText = `?? *Premios:*\n?? ${activeRaffle.internet_prize_days} dÃ­as de Internet Ilimitado\n?? ${activeRaffle.tvdigital_prize_days} dÃ­as de TV Digital`;
             entryType = 'both';
         }
         
@@ -1037,10 +1037,10 @@ client.on('message', async (msg) => {
             entryPrompt += `?? *PARA TV DIGITAL:*\nNecesitamos el ID de tu dispositivo.\n\n`;
         }
         
-        entryPrompt += `? Para registrarte envía:\n*Nombre Apellido, numero*`;
+        entryPrompt += `? Para registrarte envÃ­a:\n*Nombre Apellido, numero*`;
         
         if (activeRaffle.type === 'tvdigital') {
-            entryPrompt += `\n\nSi tienes dispositivo TV Digital, agrega también el ID:\n*Nombre, numero, ID*`;
+            entryPrompt += `\n\nSi tienes dispositivo TV Digital, agrega tambiÃ©n el ID:\n*Nombre, numero, ID*`;
         }
         
         entryPrompt += `\n\nEjemplo:\nJuan Perez, 3876630363`;
@@ -1055,7 +1055,7 @@ client.on('message', async (msg) => {
             const phoneLocal = normalizePhoneLocal(parts[1]);
             
             if (!fullName || !phoneLocal) {
-                await client.sendMessage(phone, `?? Formato inválido. Envíalo así:\n\n*Nombre Apellido, numero*\nEjemplo: Juan Perez, 3876630363`, { sendSeen: false });
+                await client.sendMessage(phone, `?? Formato invÃ¡lido. EnvÃ­alo asÃ­:\n\n*Nombre Apellido, numero*\nEjemplo: Juan Perez, 3876630363`, { sendSeen: false });
                 return;
             }
             
@@ -1070,7 +1070,7 @@ client.on('message', async (msg) => {
             }
             
             if (blocked) {
-                await client.sendMessage(phone, `? *NO PUEDES PARTICIPAR ESTE MES*\n\nGanaste un sorteo este mes. Podrás volver a participar el mes siguiente.`, { sendSeen: false });
+                await client.sendMessage(phone, `? *NO PUEDES PARTICIPAR ESTE MES*\n\nGanaste un sorteo este mes. PodrÃ¡s volver a participar el mes siguiente.`, { sendSeen: false });
                 client.removeListener('message', collector);
                 return;
             }
@@ -1095,10 +1095,10 @@ client.on('message', async (msg) => {
                     
                     let confirmMsg = `? *REGISTRO EXITOSO*\n\n`;
                     confirmMsg += `?? Nombre: *${fullName}*\n`;
-                    confirmMsg += `?? Teléfono: *${phoneLocal}*\n`;
+                    confirmMsg += `?? TelÃ©fono: *${phoneLocal}*\n`;
                     if (deviceId) confirmMsg += `?? Dispositivo: *${deviceId}*\n`;
                     confirmMsg += `?? Participantes: *${total}*\n\n`;
-                    confirmMsg += `?? ¡Mucha suerte! El sorteo se realizará próximamente.\n\n`;
+                    confirmMsg += `?? Â¡Mucha suerte! El sorteo se realizarÃ¡ prÃ³ximamente.\n\n`;
                     confirmMsg += `?? Escribe *menu* para volver.`;
                     
                     await client.sendMessage(phone, confirmMsg, { sendSeen: false });
@@ -1106,12 +1106,12 @@ client.on('message', async (msg) => {
                     if (config.raffle?.group_notifications) {
                         const groupId = config.raffle.group_id;
                         if (groupId) {
-                            const groupMsg = `?? *NUEVA INSCRIPCIÓN* ??\n\n` +
+                            const groupMsg = `?? *NUEVA INSCRIPCIÃ“N* ??\n\n` +
                                 `?? Sorteo: *${activeRaffle.title}*\n` +
                                 `?? ${fullName}\n` +
                                 `?? ${phone.split('@')[0]}\n` +
                                 `?? Total: ${total} participantes\n` +
-                                `?? ¡Mucha suerte!`;
+                                `?? Â¡Mucha suerte!`;
                             queueNotification(groupId, groupMsg);
                         }
                     }
@@ -1131,13 +1131,13 @@ client.on('message', async (msg) => {
 
     // ========= SOPORTE =========
     if (text === '6') {
-        await client.sendMessage(phone, `?? *SOPORTE TÉCNICO*\n\n${config.links.support}\n\n?? Escribe "menu" para volver`, { sendSeen: false });
+        await client.sendMessage(phone, `?? *SOPORTE TÃ‰CNICO*\n\n${config.links.support}\n\n?? Escribe "menu" para volver`, { sendSeen: false });
         return;
     }
 
     // ========= PLANES (simplificado) =========
     if (text === '2') {
-        await client.sendMessage(phone, `?? *PLANES PREMIUM*\n\n• *7 días* | 1 conexión | $500 ARS\n  _comprar7_\n\n• *15 días* | 1 conexión | $800 ARS\n  _comprar15_\n\n• *30 días* | 1 conexión | $1200 ARS\n  _comprar30_\n\n• *30 días* | 2 conexiones | $1600 ARS\n  _comprar30_2_\n\n• *30 días* | 3 conexiones | $2000 ARS\n  _comprar30_3_\n\n?? Pago: MercadoPago\n? Activación: 2-5 min\n\nEscribe el comando para comprar`, { sendSeen: false });
+        await client.sendMessage(phone, `?? *PLANES PREMIUM*\n\nâ€¢ *7 dÃ­as* | 1 conexiÃ³n | $500 ARS\n  _comprar7_\n\nâ€¢ *15 dÃ­as* | 1 conexiÃ³n | $800 ARS\n  _comprar15_\n\nâ€¢ *30 dÃ­as* | 1 conexiÃ³n | $1200 ARS\n  _comprar30_\n\nâ€¢ *30 dÃ­as* | 2 conexiones | $1600 ARS\n  _comprar30_2_\n\nâ€¢ *30 dÃ­as* | 3 conexiones | $2000 ARS\n  _comprar30_3_\n\n?? Pago: MercadoPago\n? ActivaciÃ³n: 2-5 min\n\nEscribe el comando para comprar`, { sendSeen: false });
         return;
     }
 
@@ -1209,8 +1209,8 @@ set_jq() { local tmp=$(mktemp); jq "$1" "$CONFIG" > "$tmp" && mv "$tmp" "$CONFIG
 show_header() {
     clear
     echo -e "${CYAN}+--------------------------------------------------------------+${NC}"
-    echo -e "${CYAN}¦         ???  PANEL SSH BOT PRO ULTIMATE v9.1.0                ¦${NC}"
-    echo -e "${CYAN}¦   ?? Múltiples APKs | ?? Sorteo Unificado | ?? Grupo          ¦${NC}"
+    echo -e "${CYAN}Â¦         ???  PANEL SSH BOT PRO ULTIMATE v9.1.0                Â¦${NC}"
+    echo -e "${CYAN}Â¦   ?? MÃºltiples APKs | ?? Sorteo Unificado | ?? Grupo          Â¦${NC}"
     echo -e "${CYAN}+--------------------------------------------------------------+${NC}\n"
 }
 
@@ -1246,15 +1246,15 @@ while true; do
     echo -e "${CYAN}[14]${NC} ??  Administrar referidos"
     echo -e "${CYAN}[15]${NC} ??  Configurar ServeX"
     echo -e "${CYAN}[16]${NC} ??  Administrar revendedores"
-    echo -e "${CYAN}[17]${NC} ??  Ver estadísticas"
+    echo -e "${CYAN}[17]${NC} ??  Ver estadÃ­sticas"
     echo -e "${CYAN}[18]${NC} ??  Ver logs"
     echo -e "${CYAN}[19]${NC} ??  Reparar bot"
-    echo -e "${CYAN}[20]${NC} ??  Diagnóstico del sistema"
+    echo -e "${CYAN}[20]${NC} ??  DiagnÃ³stico del sistema"
     echo -e "${CYAN}[21]${NC} ??  Backups"
     echo -e "${CYAN}[0]${NC}  ??  Salir"
     echo -e "${BLUE}??????????????????????????????????????${NC}"
     echo ""
-    read -p "?? Selecciona una opción: " OPTION
+    read -p "?? Selecciona una opciÃ³n: " OPTION
     
     case $OPTION in
         1)
@@ -1278,16 +1278,16 @@ while true; do
                 echo -e "${YELLOW}Descarga por SCP:${NC}"
                 echo -e "scp root@$(get_val '.bot.server_ip'):/root/qr-whatsapp.png ."
             else
-                echo -e "${YELLOW}??  QR no generado aún${NC}"
+                echo -e "${YELLOW}??  QR no generado aÃºn${NC}"
             fi
             pause_enter
             ;;
         4)
             clear
-            read -p "Teléfono (ej: 5491122334455@c.us): " PHONE
+            read -p "TelÃ©fono (ej: 5491122334455@c.us): " PHONE
             read -p "Usuario (auto=generar): " USERNAME
-            read -p "Contraseña (auto=generar): " PASSWORD
-            read -p "Días (0=test, 30=premium): " DAYS
+            read -p "ContraseÃ±a (auto=generar): " PASSWORD
+            read -p "DÃ­as (0=test, 30=premium): " DAYS
             [[ "$USERNAME" == "auto" || -z "$USERNAME" ]] && USERNAME="user$(tr -dc 'a-z0-9' < /dev/urandom | head -c 6)"
             [[ "$PASSWORD" == "auto" || -z "$PASSWORD" ]] && PASSWORD=$(tr -dc 'A-Za-z0-9' < /dev/urandom | head -c 12)
             [[ -z "$DAYS" ]] && DAYS=30
@@ -1301,7 +1301,7 @@ while true; do
                 EXPIRE=$(date -d "+$DAYS days" +"%Y-%m-%d 23:59:59")
                 useradd -M -s /bin/false -e "$(date -d "+$DAYS days" +%Y-%m-%d)" "$USERNAME" && echo "$USERNAME:$PASSWORD" | chpasswd
                 sqlite3 "$DB" "INSERT INTO users (phone, username, password, tipo, expires_at, max_connections, status) VALUES ('$PHONE', '$USERNAME', '$PASSWORD', 'premium', '$EXPIRE', 1, 1)"
-                echo -e "${GREEN}? Usuario premium creado ($DAYS días)${NC}"
+                echo -e "${GREEN}? Usuario premium creado ($DAYS dÃ­as)${NC}"
             fi
             echo -e "?? $USERNAME | ?? $PASSWORD"
             pause_enter
@@ -1345,17 +1345,17 @@ while true; do
                 echo -e "${GREEN}? Token configurado${NC}"
                 pm2 restart ssh-bot 2>/dev/null || true
             else
-                echo -e "${RED}? Token inválido${NC}"
+                echo -e "${RED}? Token invÃ¡lido${NC}"
             fi
             pause_enter
             ;;
         9)
             clear
-            echo -e "${YELLOW}GESTIÓN DE APKs${NC}\n"
+            echo -e "${YELLOW}GESTIÃ“N DE APKs${NC}\n"
             echo -e "1) Configurar APK Internet Ilimitado"
             echo -e "2) Configurar APK IPTV Digital"
             echo -e "3) Ver estado actual"
-            read -p "Opción: " APKOPT
+            read -p "OpciÃ³n: " APKOPT
             case $APKOPT in
                 1)
                     read -p "Ruta del APK Internet (ej: /root/app.apk): " APKPATH
@@ -1391,7 +1391,7 @@ while true; do
                 ACTIVE=$(sqlite3 "$DB" "SELECT id, title, type FROM unified_raffles WHERE active=1 LIMIT 1;" 2>/dev/null)
                 if [[ -n "$ACTIVE" ]]; then
                     echo -e "${GREEN}?? SORTEO ACTIVO:${NC}"
-                    echo "$ACTIVE" | awk -F'|' '{print "  ID: " $1 "\n  Título: " $2 "\n  Tipo: " $3}'
+                    echo "$ACTIVE" | awk -F'|' '{print "  ID: " $1 "\n  TÃ­tulo: " $2 "\n  Tipo: " $3}'
                     PART=$(sqlite3 "$DB" "SELECT COUNT(*) FROM unified_raffle_entries WHERE raffle_id=$(echo "$ACTIVE" | cut -d'|' -f1);")
                     echo -e "  Participantes: $PART\n"
                 else
@@ -1403,18 +1403,18 @@ while true; do
                 echo -e "3) Ejecutar sorteo"
                 echo -e "4) Historial"
                 echo -e "0) Volver"
-                read -p "Opción: " SOPT
+                read -p "OpciÃ³n: " SOPT
                 
                 case $SOPT in
                     0) break ;;
                     1)
-                        read -p "Título del sorteo: " TITLE
+                        read -p "TÃ­tulo del sorteo: " TITLE
                         echo "Tipo: 1) Solo Internet | 2) Solo TV Digital | 3) Ambos"
-                        read -p "Opción: " TOPT
+                        read -p "OpciÃ³n: " TOPT
                         case $TOPT in
-                            1) TYPE="internet"; read -p "Días de Internet: " DAYS;;
-                            2) TYPE="tvdigital"; read -p "Días de TV Digital: " DAYS;;
-                            3) TYPE="both"; read -p "Días de Internet: " IDAYS; read -p "Días de TV Digital: " TDAYS;;
+                            1) TYPE="internet"; read -p "DÃ­as de Internet: " DAYS;;
+                            2) TYPE="tvdigital"; read -p "DÃ­as de TV Digital: " DAYS;;
+                            3) TYPE="both"; read -p "DÃ­as de Internet: " IDAYS; read -p "DÃ­as de TV Digital: " TDAYS;;
                         esac
                         sqlite3 "$DB" "UPDATE unified_raffles SET active=0 WHERE active=1"
                         if [[ "$TYPE" == "internet" ]]; then
@@ -1436,7 +1436,7 @@ while true; do
                     3)
                         RID=$(sqlite3 "$DB" "SELECT id FROM unified_raffles WHERE active=1 LIMIT 1;")
                         [[ -z "$RID" ]] && { echo "No hay sorteo activo"; pause_enter; continue; }
-                        echo -e "${RED}?? Esta acción es irreversible${NC}"
+                        echo -e "${RED}?? Esta acciÃ³n es irreversible${NC}"
                         read -p "Escribe CONFIRMAR para continuar: " CONF
                         [[ "$CONF" != "CONFIRMAR" ]] && continue
                         
@@ -1445,7 +1445,7 @@ while true; do
                         I=0
                         while IFS='|' read -r WID WNAME WPHONE; do
                             I=$((I+1))
-                            MSG="?? *GANASTE EL SORTEO* ??\n\nHola $WNAME!\n? ¡Felicidades! Fuiste seleccionado/a.\n\n"
+                            MSG="?? *GANASTE EL SORTEO* ??\n\nHola $WNAME!\n? Â¡Felicidades! Fuiste seleccionado/a.\n\n"
                             MSG+="?? *Premio:* "
                             TYPE=$(sqlite3 "$DB" "SELECT type FROM unified_raffles WHERE id=$RID")
                             if [[ "$TYPE" == "internet" ]]; then
@@ -1455,10 +1455,10 @@ while true; do
                                 EXPIRE=$(date -d "+$DAYS days" +"%Y-%m-%d 23:59:59")
                                 useradd -M -s /bin/false -e "$(date -d "+$DAYS days" +%Y-%m-%d)" "$USERNAME" && echo "$USERNAME:$PASSWORD" | chpasswd
                                 sqlite3 "$DB" "INSERT INTO users (phone, username, password, tipo, expires_at, max_connections, status) VALUES ('$WID', '$USERNAME', '$PASSWORD', 'premium', '$EXPIRE', 1, 1)"
-                                MSG+="$DAYS días de Internet Ilimitado\n\n?? *DATOS:*\n?? Usuario: $USERNAME\n?? Contraseña: $PASSWORD"
+                                MSG+="$DAYS dÃ­as de Internet Ilimitado\n\n?? *DATOS:*\n?? Usuario: $USERNAME\n?? ContraseÃ±a: $PASSWORD"
                             elif [[ "$TYPE" == "tvdigital" ]]; then
                                 DAYS=$(sqlite3 "$DB" "SELECT tvdigital_prize_days FROM unified_raffles WHERE id=$RID")
-                                MSG+="$DAYS días de TV Digital\n\n?? Contacta soporte para activar tu premio."
+                                MSG+="$DAYS dÃ­as de TV Digital\n\n?? Contacta soporte para activar tu premio."
                             else
                                 IDAYS=$(sqlite3 "$DB" "SELECT internet_prize_days FROM unified_raffles WHERE id=$RID")
                                 TDAYS=$(sqlite3 "$DB" "SELECT tvdigital_prize_days FROM unified_raffles WHERE id=$RID")
@@ -1467,7 +1467,7 @@ while true; do
                                 EXPIRE=$(date -d "+$IDAYS days" +"%Y-%m-%d 23:59:59")
                                 useradd -M -s /bin/false -e "$(date -d "+$IDAYS days" +%Y-%m-%d)" "$USERNAME" && echo "$USERNAME:$PASSWORD" | chpasswd
                                 sqlite3 "$DB" "INSERT INTO users (phone, username, password, tipo, expires_at, max_connections, status) VALUES ('$WID', '$USERNAME', '$PASSWORD', 'premium', '$EXPIRE', 1, 1)"
-                                MSG+="$IDAYS días de Internet Ilimitado y $TDAYS días de TV Digital\n\n?? *DATOS INTERNET:*\n?? Usuario: $USERNAME\n?? Contraseña: $PASSWORD\n\n?? *TV DIGITAL:* Contacta soporte."
+                                MSG+="$IDAYS dÃ­as de Internet Ilimitado y $TDAYS dÃ­as de TV Digital\n\n?? *DATOS INTERNET:*\n?? Usuario: $USERNAME\n?? ContraseÃ±a: $PASSWORD\n\n?? *TV DIGITAL:* Contacta soporte."
                             fi
                             sqlite3 "$DB" "INSERT INTO notifications (whatsapp_id, message, sent) VALUES ('$WID', '$(echo "$MSG" | sed "s/'/''/g")', 0)"
                         done <<< "$WINNERS"
@@ -1498,7 +1498,7 @@ while true; do
             echo -e "${YELLOW}CONFIGURAR GRUPO DE NOTIFICACIONES${NC}\n"
             CURRENT=$(get_val '.raffle.group_id')
             echo -e "Grupo actual: ${CURRENT:-"No configurado"}\n"
-            echo -e "Para obtener el ID del grupo:\n1. Agrega el bot al grupo\n2. Envía un mensaje al grupo\n3. Escribe en el bot: *!groupid*\n"
+            echo -e "Para obtener el ID del grupo:\n1. Agrega el bot al grupo\n2. EnvÃ­a un mensaje al grupo\n3. Escribe en el bot: *!groupid*\n"
             read -p "ID del grupo (ej: 1234567890-123456@g.us): " GID
             if [[ -n "$GID" ]]; then
                 set_jq '.raffle.group_id = "'"$GID"'"'
@@ -1522,31 +1522,31 @@ while true; do
         13)
             clear
             echo -e "${YELLOW}CUPONES${NC}\n"
-            echo -e "1) Crear cupón"
+            echo -e "1) Crear cupÃ³n"
             echo -e "2) Listar cupones"
             echo -e "3) Asignar a usuario"
-            read -p "Opción: " COPT
+            read -p "OpciÃ³n: " COPT
             case $COPT in
                 1)
-                    read -p "Código (Enter=auto): " CODE
+                    read -p "CÃ³digo (Enter=auto): " CODE
                     [[ -z "$CODE" ]] && CODE="CPN-$(date +%s | tail -c 7)-$(tr -dc 'A-Z0-9' </dev/urandom | head -c 6)"
-                    echo "Tipo: 1=Descuento % | 2=Días gratis"
+                    echo "Tipo: 1=Descuento % | 2=DÃ­as gratis"
                     read -p "Tipo: " TOPT
                     if [[ "$TOPT" == "1" ]]; then
                         read -p "Porcentaje: " VAL
                         TYPE="discount_percent"
                     else
-                        read -p "Días: " VAL
+                        read -p "DÃ­as: " VAL
                         TYPE="free_days"
                     fi
                     sqlite3 "$DB" "INSERT INTO coupons (code, type, value, valid_from, max_uses, active, created_by) VALUES ('$CODE', '$TYPE', $VAL, datetime('now'), 1, 1, 'admin')"
-                    echo -e "${GREEN}? Cupón creado: $CODE${NC}"
+                    echo -e "${GREEN}? CupÃ³n creado: $CODE${NC}"
                     ;;
                 2)
                     sqlite3 -column -header "$DB" "SELECT code, type, value, active, uses, created_at FROM coupons ORDER BY id DESC LIMIT 30"
                     ;;
                 3)
-                    read -p "Código: " CODE
+                    read -p "CÃ³digo: " CODE
                     read -p "WhatsApp (ej: 5491122334455@c.us): " PHONE
                     sqlite3 "$DB" "INSERT INTO user_coupons (phone, coupon_code, status) VALUES ('$PHONE', '$CODE', 'active')"
                     echo -e "${GREEN}? Asignado${NC}"
@@ -1560,7 +1560,7 @@ while true; do
             echo -e "1) Listar pendientes"
             echo -e "2) Confirmar referido"
             echo -e "3) Configurar recompensa"
-            read -p "Opción: " ROPT
+            read -p "OpciÃ³n: " ROPT
             case $ROPT in
                 1)
                     sqlite3 -column -header "$DB" "SELECT id, referrer_whatsapp, referred_name, referred_phone_local, created_at FROM referrals WHERE status='pending'"
@@ -1573,11 +1573,11 @@ while true; do
                     sqlite3 "$DB" "INSERT INTO coupons (code, type, value, valid_from, valid_to, max_uses, active, created_by) VALUES ('$CODE', 'discount_percent', $DISC, datetime('now'), datetime('now', '+30 days'), 1, 1, 'referral')"
                     sqlite3 "$DB" "INSERT INTO user_coupons (phone, coupon_code, status) VALUES ('$REF', '$CODE', 'active')"
                     sqlite3 "$DB" "UPDATE referrals SET status='rewarded', rewarded_at=CURRENT_TIMESTAMP, coupon_code='$CODE' WHERE id=$RID"
-                    echo -e "${GREEN}? Confirmado, cupón: $CODE${NC}"
+                    echo -e "${GREEN}? Confirmado, cupÃ³n: $CODE${NC}"
                     ;;
                 3)
                     read -p "Descuento %: " DISC
-                    read -p "Días gratis: " DAYS
+                    read -p "DÃ­as gratis: " DAYS
                     set_jq '.referrals.reward_discount_percent = ('"$DISC"')'
                     set_jq '.referrals.reward_free_days = ('"$DAYS"')'
                     echo -e "${GREEN}? Actualizado${NC}"
@@ -1586,7 +1586,7 @@ while true; do
             pause_enter
             ;;
         15|16|17|18|19|20|21)
-            echo -e "${YELLOW}Función en desarrollo - usa las opciones básicas por ahora${NC}"
+            echo -e "${YELLOW}FunciÃ³n en desarrollo - usa las opciones bÃ¡sicas por ahora${NC}"
             pause_enter
             ;;
         0)
@@ -1594,7 +1594,7 @@ while true; do
             exit 0
             ;;
         *)
-            echo -e "\n${RED}? Opción inválida${NC}"
+            echo -e "\n${RED}? OpciÃ³n invÃ¡lida${NC}"
             sleep 1
             ;;
     esac
@@ -1622,25 +1622,25 @@ clear
 echo -e "${GREEN}${BOLD}"
 cat << "FINAL"
 +--------------------------------------------------------------+
-¦                                                              ¦
-¦      ?? INSTALACIÓN COMPLETA - SSH BOT PRO ULTIMATE ??      ¦
-¦                                                              ¦
-¦         ?? v9.1.0 - TODAS LAS FUNCIONALIDADES              ¦
-¦                                                              ¦
-¦   ? Múltiples APKs (Internet Ilimitado + IPTV)            ¦
-¦   ? Sorteo unificado (Internet / TV / Ambos)              ¦
-¦   ? Notificaciones en grupo de WhatsApp                    ¦
-¦   ? MercadoPago SDK v2.x FULLY FIXED                       ¦
-¦   ? WhatsApp Web parcheado                                 ¦
-¦   ? Sistema de revendedores con créditos                   ¦
-¦   ? Panel de control completo                              ¦
-¦                                                              ¦
+Â¦                                                              Â¦
+Â¦      ?? INSTALACIÃ“N COMPLETA - SSH BOT PRO ULTIMATE ??      Â¦
+Â¦                                                              Â¦
+Â¦         ?? v9.1.0 - TODAS LAS FUNCIONALIDADES              Â¦
+Â¦                                                              Â¦
+Â¦   ? MÃºltiples APKs (Internet Ilimitado + IPTV)            Â¦
+Â¦   ? Sorteo unificado (Internet / TV / Ambos)              Â¦
+Â¦   ? Notificaciones en grupo de WhatsApp                    Â¦
+Â¦   ? MercadoPago SDK v2.x FULLY FIXED                       Â¦
+Â¦   ? WhatsApp Web parcheado                                 Â¦
+Â¦   ? Sistema de revendedores con crÃ©ditos                   Â¦
+Â¦   ? Panel de control completo                              Â¦
+Â¦                                                              Â¦
 +--------------------------------------------------------------+
 FINAL
 echo -e "${NC}"
 
 echo -e "${CYAN}--------------------------------------------------------------${NC}"
-echo -e "${GREEN}? INSTALACIÓN COMPLETA - SSH BOT PRO ULTIMATE${NC}"
+echo -e "${GREEN}? INSTALACIÃ“N COMPLETA - SSH BOT PRO ULTIMATE${NC}"
 echo -e "${CYAN}--------------------------------------------------------------${NC}\n"
 
 echo -e "${YELLOW}?? COMANDOS:${NC}\n"
@@ -1648,24 +1648,24 @@ echo -e "  ${GREEN}sshbot${NC}           - Panel de control"
 echo -e "  ${GREEN}pm2 logs ssh-bot${NC} - Ver logs"
 echo -e "  ${GREEN}pm2 restart ssh-bot${NC} - Reiniciar\n"
 
-echo -e "${YELLOW}?? CONFIGURACIÓN INICIAL:${NC}\n"
+echo -e "${YELLOW}?? CONFIGURACIÃ“N INICIAL:${NC}\n"
 echo -e "  1. Ejecuta: ${GREEN}sshbot${NC}"
-echo -e "  2. Opción ${CYAN}[8]${NC} - Configurar MercadoPago"
-echo -e "  3. Opción ${CYAN}[3]${NC} - Escanear QR WhatsApp"
-echo -e "  4. Opción ${CYAN}[9]${NC} - Subir APKs (Internet e IPTV)"
-echo -e "  5. Opción ${CYAN}[10]${NC} - Crear sorteo"
-echo -e "  6. Opción ${CYAN}[11]${NC} - Configurar grupo de notificaciones\n"
+echo -e "  2. OpciÃ³n ${CYAN}[8]${NC} - Configurar MercadoPago"
+echo -e "  3. OpciÃ³n ${CYAN}[3]${NC} - Escanear QR WhatsApp"
+echo -e "  4. OpciÃ³n ${CYAN}[9]${NC} - Subir APKs (Internet e IPTV)"
+echo -e "  5. OpciÃ³n ${CYAN}[10]${NC} - Crear sorteo"
+echo -e "  6. OpciÃ³n ${CYAN}[11]${NC} - Configurar grupo de notificaciones\n"
 
 echo -e "${YELLOW}?? APKs:${NC}"
-echo -e "  • Internet Ilimitado: ${CYAN}/root/app.apk${NC}"
-echo -e "  • IPTV Digital: ${CYAN}/root/iptv.apk${NC}\n"
+echo -e "  â€¢ Internet Ilimitado: ${CYAN}/root/app.apk${NC}"
+echo -e "  â€¢ IPTV Digital: ${CYAN}/root/iptv.apk${NC}\n"
 
 echo -e "${YELLOW}?? DASHBOARD:${NC}"
-echo -e "  • URL: ${CYAN}http://$SERVER_IP:8787${NC}\n"
+echo -e "  â€¢ URL: ${CYAN}http://$SERVER_IP:8787${NC}\n"
 
 echo -e "${CYAN}--------------------------------------------------------------${NC}\n"
 
-read -p "$(echo -e "${YELLOW}¿Abrir panel? (s/N): ${NC}")" -n 1 -r
+read -p "$(echo -e "${YELLOW}Â¿Abrir panel? (s/N): ${NC}")" -n 1 -r
 echo
 if [[ $REPLY =~ ^[Ss]$ ]]; then
     /usr/local/bin/sshbot
